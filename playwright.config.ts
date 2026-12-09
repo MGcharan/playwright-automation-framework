@@ -36,7 +36,7 @@ export default defineConfig({
     screenshot: 'only-on-failure',
     video:'retain-on-failure',
     trace: 'on-first-retry',
-    headless:false,
+    headless: process.env.CI ? true : false,
      actionTimeout: 10000,
      baseURL:process.env.BASE_URL
   },
