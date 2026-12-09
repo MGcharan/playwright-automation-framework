@@ -1,0 +1,17 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Environment variables
+.env
+
+# Practice files
+old-practice/
+
+# Visual test snapshots (optional - can keep or ignore)
+# tests/visual.spec.ts-snapshots/
