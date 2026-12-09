@@ -18,7 +18,7 @@ jobs:
     - name: Install Playwright Browsers
       run: npx playwright install --with-deps
     - name: Run Playwright tests
-      run: npx playwright test --ignore-tests-matching "visual|api-test|register"
+      run: npx playwright test --grep-invert "visual|api-test|register"
     - uses: actions/upload-artifact@v4
       if: ${{ !cancelled() }}
       with:
